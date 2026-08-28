@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="jayalankapos.client/jayalankapos.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="JayalankaPOS.Server/JayalankaPOS.Server.csproj" />
+</Solution>
